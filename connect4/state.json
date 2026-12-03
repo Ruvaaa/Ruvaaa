@@ -43,7 +43,7 @@
       "red",
       "blue",
       "red",
-      null
+      "red"
     ],
     [
       "red",
@@ -55,8 +55,8 @@
       "red"
     ]
   ],
-  "turn": "red",
+  "turn": "blue",
   "status": "in_progress",
   "winner": null,
-  "moves": 14
+  "moves": 15
 }
