@@ -19,7 +19,7 @@
       null
     ],
     [
-      "blue",
+      null,
       null,
       null,
       null,
@@ -28,35 +28,35 @@
       null
     ],
     [
-      "red",
-      "blue",
-      "red",
-      "blue",
       null,
-      "blue",
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     [
-      "blue",
-      "red",
-      "blue",
-      "red",
-      "blue",
-      "red",
-      "red"
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     [
-      "red",
-      "blue",
-      "red",
-      "blue",
-      "red",
-      "blue",
-      "red"
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ],
-  "turn": "blue",
-  "status": "won",
-  "winner": "blue",
-  "moves": 20
+  "turn": "red",
+  "status": "in_progress",
+  "winner": null,
+  "moves": 0
 }
